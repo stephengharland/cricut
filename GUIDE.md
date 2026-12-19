@@ -1,7 +1,7 @@
 # Making things with Claude and the Cricut
 
-**You need:** the Cricut, a mat, your material, and the Claude app open on the Cricut folder (Steve sets this
-up once). A fold line needs a scoring stylus or scoring wheel. Written lettering needs a Cricut pen.
+**You need:** the Cricut, a mat, your material, and the Claude app open on the Cricut folder (this is set
+up once, see the README). A fold line needs a scoring stylus or scoring wheel. Written lettering needs a Cricut pen.
 
 1. **Open Design Space** and sign in. Leave it open.
 2. **Tell Claude what you want**, in your own words. For example: "Make a folded name card that says Hazel, about

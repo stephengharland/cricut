@@ -10,7 +10,7 @@ loads the material and presses Go.
 ## Set up a Mac
 
 1. Run `xcode-select --install` if the Mac has no Python or git yet.
-2. Clone this repo to `~/Documents/Cricut`, signed in with a GitHub account that can see it.
+2. Run `git clone https://github.com/stephengharland/cricut.git ~/Documents/Cricut`.
 3. Run `./cricut make examples/name-card.json`. The first run installs what it needs inside the folder.
 4. Install Design Space from [cricut.com](https://cricut.com/apps) and have the account holder sign in.
 5. Install the Claude desktop app, sign in, open the folder in the Code tab, and turn on computer use in the app's

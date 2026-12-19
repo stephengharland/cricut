@@ -1,6 +1,6 @@
 # Ways to connect a Cricut Maker 4 to Claude
 
-Researched 19 December 2026. Steve chose route 2, with route 1 underneath it.
+Researched 19 December 2026. This project uses route 2, with route 1 underneath it.
 
 | Route | What it can do | Chance an app update breaks it | Cricut's terms |
 | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Researched 19 December 2026. Steve chose route 2, with route 1 underneath it.
 ## Why not an MCP server yet
 
 Claude Code runs the file maker directly, so a server would add setup on both Macs and no new ability. It would
-be worth it if she wants to use the Claude chat app instead.
+be worth it for someone who wants to use the Claude chat app instead.
 [cutfile-preflight](https://github.com/Botanicare-Dev/cutfile-preflight) is a public one that checks files only.
 
 ## Why not the direct route
@@ -43,7 +43,7 @@ be worth it if she wants to use the Claude chat app instead.
   drive an Explore Air 2, and [KindCut](https://github.com/desm-it/KindCut) an original Joy. None supports a Maker 4.
 - Movement commands on the Explore Air 2 are encrypted with AES-256, and opencutter ships per-model keys.
   Getting keys for a Maker 4 would mean going around Cricut's encryption, which is off the table.
-- Risks: her account, and the warranty. Cricut's
+- Risks: the Cricut account, and the warranty. Cricut's
   [2022 Maker warranty for Australia and New Zealand](https://staticcontent.cricut.com/pdf/warranties/maker/ANZ_Warranty_Maker_Sept2022.pdf)
   excludes damage from "physical and/or software modifications". I did not find the Maker 4's own version.
 
