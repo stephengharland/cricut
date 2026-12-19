@@ -1,0 +1,9 @@
+{
+  "about": "Folded name card for a table or a shelf. Hazel is a placeholder name.",
+  "items": [
+    {"shape": "rect", "tool": "cut", "layer": "card", "x": 0, "y": 0, "w": 90, "h": 100, "r": 4},
+    {"shape": "line", "tool": "score", "layer": "fold", "points": [[0, 50], [90, 50]]},
+    {"shape": "text", "tool": "pen", "layer": "name", "text": "Hazel", "font": "Snell Roundhand", "style": "Bold",
+     "cx": 45, "cy": 75, "fit_w": 66, "fit_h": 30}
+  ]
+}

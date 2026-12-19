@@ -1,0 +1,11 @@
+#!/bin/bash
+# Runs the cut-file maker. The first run sets itself up (about a minute, needs internet).
+set -e
+here="$(cd "$(dirname "$0")" && pwd)"
+py="$here/.venv/bin/python3"
+if ! "$py" -c "import fontTools, uharfbuzz, pathops, shapely, PIL" 2>/dev/null; then
+  echo "Setting up for the first time..." >&2
+  /usr/bin/python3 -m venv "$here/.venv" >&2
+  "$py" -m pip install --quiet --disable-pip-version-check -r "$here/requirements.txt" >&2
+fi
+exec "$py" "$here/cutmaker.py" "$@"

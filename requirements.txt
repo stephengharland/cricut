@@ -1,0 +1,5 @@
+fonttools==4.60.2
+uharfbuzz==0.51.7
+skia-pathops==0.8.0.post2
+shapely==2.0.7
+pillow==11.3.0
