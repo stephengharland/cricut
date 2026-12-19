@@ -204,7 +204,7 @@ def build(design):
     x1, y1 = max(b[2] for b in boxes), max(b[3] for b in boxes)
 
     out, cut_n = [], 0
-    for tool in ("pen", "score", "cut"):
+    for tool in ("cut", "score", "pen"):  # later layers sit on top, so the card must not hide its fold
         for (t, name), path in layers.items():
             if t != tool:
                 continue

@@ -33,12 +33,12 @@ class Making(Case):
         w, h, layers, problems, warnings = self.make(*design["items"])
         self.assertAlmostEqual(w, 90, places=1)
         self.assertAlmostEqual(h, 100, places=1)
-        self.assertEqual([l["tool"] for l in layers], ["pen", "score", "cut"])
+        self.assertEqual([l["tool"] for l in layers], ["cut", "score", "pen"])  # card at the bottom
         self.assertEqual((problems, warnings), ([], []))
 
     def test_text_is_outlines_at_the_asked_size(self):
         _, _, layers, problems, _ = self.make(CARD, dict(NAME, text="Ig", tool="pen", fit_w=30))
-        xs = [x for pts, _ in layers[0]["lines"] for x, _ in pts]
+        xs = [x for pts, _ in layers[-1]["lines"] for x, _ in pts]
         self.assertAlmostEqual(max(xs) - min(xs), 30, places=1)
         self.assertNotIn("<text", self.file.read_text())
         self.assertEqual(problems, [])
